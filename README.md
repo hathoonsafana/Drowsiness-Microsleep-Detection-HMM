@@ -2,7 +2,7 @@
 
 **Intelligent Driver Safety Monitoring System**
 
-🚀 **Live Demo:** https://hathoonsafana-drowsiness-microsleep-detection-hmm-app-jrqip7.streamlit.app/
+🚀 **Live Demo:** https://drowsiness-ai.streamlit.app/
 
 💻 **GitHub Repository:** https://github.com/hathoonsafana/Drowsiness-Microsleep-Detection-HMM
 
